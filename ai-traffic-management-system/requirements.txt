@@ -1,0 +1,12 @@
+opencv-python
+ultralytics
+numpy
+
+langchain
+langchain-core
+langchain-openai
+
+openai
+python-dotenv
+
+pyttsx3
