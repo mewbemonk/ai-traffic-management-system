@@ -10,3 +10,5 @@ openai
 python-dotenv
 
 pyttsx3
+
+gradio
